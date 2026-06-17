@@ -2,8 +2,8 @@ import React from 'react';
 import { motion } from 'framer-motion';
 
 const STATS = [
-  { value: "15+", label: "Projects Completed", description: "Built and deployed software products" },
-  { value: "20+", label: "Technologies Known", description: "Languages, tools & databases" },
+  { value: "12+", label: "Projects Completed", description: "Built and deployed software products" },
+  { value: "25+", label: "Technologies Known", description: "Languages, tools & databases" },
   { value: "5+", label: "Years Learning", description: "Evolving computer science skills" },
   { value: "10+", label: "Clients Served", description: "Custom corporate web solutions" }
 ];

@@ -141,7 +141,7 @@ const Hero = () => {
             </a>
 
             <a
-              href="#resume"
+              href="https://drive.google.com/file/d/1AQN8V_-6oY2LYs9ayEEZzoe9H6PyRpaY/view?usp=drive_link"
               onClick={handleScrollToResume}
               className="btn-secondary flex items-center gap-2 text-textSecondary hover:text-white text-sm md:text-base cursor-pointer"
             >
