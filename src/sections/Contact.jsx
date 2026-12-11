@@ -56,18 +56,44 @@ const Contact = () => {
     }
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     if (validate()) {
       setIsSubmitting(true);
-      // Simulate API post request delay
-      setTimeout(() => {
+      
+      try {
+        // We use Web3Forms (a free frontend email API service) to route contact details to your inbox
+        const response = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json"
+          },
+          body: JSON.stringify({
+            access_key: "YOUR_WEB3FORMS_ACCESS_KEY", // <-- Paste your Web3Forms Access Key here!
+            name: formData.name,
+            email: formData.email,
+            subject: formData.subject || `Portfolio Connection from ${formData.name}`,
+            message: formData.message
+          })
+        });
+
+        const result = await response.json();
+
+        if (result.success) {
+          setSubmitSuccess(true);
+          setFormData({ name: '', email: '', subject: '', message: '' });
+          setTimeout(() => setSubmitSuccess(false), 5000);
+        } else {
+          console.error("Submit Error:", result);
+          alert("There was an issue sending the message. Please email varunbhalerao028@gmail.com directly!");
+        }
+      } catch (error) {
+        console.error("Connection Error:", error);
+        alert("Failed to connect to the email server. Please check your network or send an email directly.");
+      } finally {
         setIsSubmitting(false);
-        setSubmitSuccess(true);
-        setFormData({ name: '', email: '', subject: '', message: '' });
-        // Reset success state after a delay
-        setTimeout(() => setSubmitSuccess(false), 5000);
-      }, 1500);
+      }
     }
   };
 

@@ -4,15 +4,15 @@ import { Briefcase, Calendar, ExternalLink } from 'lucide-react';
 
 const EXPERIENCES = [
   {
-    role: "Co-Founder & Web Developer",
+    role: "Web Developer Intern",
     company: "Creā Space",
     link: "https://creaspace.in",
-    duration: "Jan 2026 – Present",
+    duration: "Feb 2026 – Oct 2026",
     responsibilities: [
-      "Co-founded a digital solutions agency specializing in website development and business automation.",
-      "Designed and developed responsive websites for clients across multiple industries.",
-      "Managed client requirements, project delivery, hosting, and website maintenance.",
-      "Collaborated with businesses to enhance their online presence and generate leads through digital solutions."
+      "Developed full-stack business applications and automation workflows using React.js, JavaScript, PHP, SQL, and APIs.",
+      "Built backend integrations and data-driven workflows for business process automation and client-specific software solutions.",
+      "Translated ambiguous business requirements into functional software prototypes and production-ready web solutions.",
+      "Collaborated with the development team to develop, test, deploy, debug, and optimize software components."
     ],
     highlight: true
   },
@@ -103,7 +103,7 @@ const Experience = () => {
                             {exp.duration}
                           </span>
                           <span className="px-2.5 py-0.5 rounded-full bg-white/5 text-textSecondary text-[10px] uppercase font-mono tracking-wider">
-                            Full-time Co-Founder
+                            Internship
                           </span>
                         </div>
 

@@ -62,7 +62,7 @@ const About = () => {
               I am a final-year <strong className="text-white">Computer Engineering student</strong> with a focus on full-stack web development, Python programming, and AI-powered application development. I specialize in React.js, Python, PHP, SQL, Firebase, Supabase, and data analytics tools including Pandas, NumPy, and Power BI.
             </p>
             <p>
-              As the <strong className="text-white">Co-Founder and Web Developer</strong> at <a href="https://creaspace.in" target="_blank" rel="noopener noreferrer" className="text-accentCyan hover:underline">Creā Space</a>, I design and deliver high-performance web applications and workflow automation tools for clients across multiple industries.
+              As a <strong className="text-white">Web Developer Intern</strong> at <a href="https://creaspace.in" target="_blank" rel="noopener noreferrer" className="text-accentCyan hover:underline">Creā Space</a>, I design and deliver high-performance web applications and workflow automation tools for clients across multiple industries.
             </p>
             <p>
               I am highly passionate about software engineering, machine learning, and translating complex customer requirements into responsive, scalable, and modern digital ecosystems.

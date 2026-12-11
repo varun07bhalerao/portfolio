@@ -65,7 +65,7 @@ const Resume = () => {
         {/* Buttons */}
         <div className="flex flex-wrap gap-4 justify-center items-center">
           <a
-            href="https://drive.google.com/file/d/1AQN8V_-6oY2LYs9ayEEZzoe9H6PyRpaY/view?usp=drive_link"
+            href="https://drive.google.com/file/d/1LOTZon1b7dhL0DYPRIRI82aijxy1IXws/view?usp=drive_link"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary flex items-center gap-2 text-white text-sm md:text-base cursor-pointer"
@@ -75,7 +75,7 @@ const Resume = () => {
           </a>
 
           <a
-            href="https://drive.google.com/file/d/1AQN8V_-6oY2LYs9ayEEZzoe9H6PyRpaY/view?usp=drive_link"
+            href="https://drive.google.com/file/d/1LOTZon1b7dhL0DYPRIRI82aijxy1IXws/view?usp=drive_link"
             download
             target="_blank"
             rel="noopener noreferrer"

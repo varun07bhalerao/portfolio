@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ExternalLink, Cpu, Layout, Activity, FileText, Database, Shield } from 'lucide-react';
+import { ExternalLink, Cpu, Layout, Activity, FileText, Database, Shield, Sparkles } from 'lucide-react';
 import { Github } from '../components/BrandIcons';
 
 const CATEGORIES = ["All", "AI & ML", "Web Dev", "Software"];
@@ -8,6 +8,16 @@ const CATEGORIES = ["All", "AI & ML", "Web Dev", "Software"];
 const PROJECTS = [
   {
     id: 1,
+    title: "VyaparMitra – AI-Powered Business Assistant",
+    description: "Built an AI-powered platform for small merchants with voice-based bookkeeping, invoice data extraction, customer credit (Udhar) tracking, and an interactive analytics & GST insights dashboard.",
+    tech: ["React", "TypeScript", "Python", "Gemini AI", "ElevenLabs", "Supabase"],
+    github: "https://github.com/varun07bhalerao",
+    category: "AI & ML",
+    icon: <Sparkles className="text-accentCyan" size={24} />,
+    color: "from-cyan-500 to-teal-500"
+  },
+  {
+    id: 2,
     title: "WebCraft – AI Website Builder",
     description: "Developed an AI-powered website builder that enables users to create professional websites through an intuitive, no-code interface. Implemented customizable templates, responsive design generation, and automated website creation workflows.",
     tech: ["React", "JavaScript", "Tailwind CSS", "AI"],
@@ -17,27 +27,27 @@ const PROJECTS = [
     color: "from-[#00E5FF] to-[#6366F1]"
   },
   {
-    id: 2,
-    title: "SkillBridge – AI Resume Analyser",
-    description: "Built an ML web app that parses resumes to generate job role recommendations, identify skill gaps, and provide personalized learning resources and career path guidance.",
-    tech: ["React", "JavaScript", "Python", "Machine Learning", "Supabase"],
+    id: 3,
+    title: "SkillBridge – AI Resume Analyser & Career Guidance",
+    description: "Built a full-stack AI career guidance system using multi-stage NLP parsing to extract skills, identify skill gaps, match roles, and deliver data-driven career recommendations.",
+    tech: ["React", "JavaScript", "Tailwind CSS", "Python", "ML", "Supabase", "APIs"],
     github: "https://github.com/varun07bhalerao",
     category: "AI & ML",
     icon: <Cpu className="text-accentPurple" size={24} />,
     color: "from-[#8B5CF6] to-[#A855F7]"
   },
   {
-    id: 3,
+    id: 4,
     title: "FitFuel – ML Diet & Fitness Planner",
-    description: "Built an ML recommendation engine that predicts fitness goals and generates personalized diet plans with complete nutritional analysis and meal planning guides.",
-    tech: ["React", "Python", "Scikit-Learn", "NLP", "Pandas"],
+    description: "Built an ML recommendation system predicting fitness goals (lean muscle, bulking, weight loss) with BMI-based classification and meal plans computing full macro/micronutrient breakdowns.",
+    tech: ["React", "JavaScript", "Python", "Scikit-learn", "NLP", "Pandas"],
     github: "https://github.com/varun07bhalerao",
     category: "AI & ML",
     icon: <Activity className="text-pink-500" size={24} />,
     color: "from-pink-500 to-[#8B5CF6]"
   },
   {
-    id: 4,
+    id: 5,
     title: "Billing System Desktop App",
     description: "Developed a desktop billing application with invoice generation, customer management, and transaction tracking capabilities, featuring offline reliability.",
     tech: ["Python", "Tkinter", "MySQL"],
@@ -47,7 +57,7 @@ const PROJECTS = [
     color: "from-yellow-500 to-orange-500"
   },
   {
-    id: 5,
+    id: 6,
     title: "Client Management System",
     description: "Built a web-based management system for technical classes to manage students, staff, fees, and courses efficiently, with detailed administrative dashboards.",
     tech: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
@@ -57,7 +67,7 @@ const PROJECTS = [
     color: "from-blue-500 to-indigo-500"
   },
   {
-    id: 6,
+    id: 7,
     title: "Creā Leads Finder",
     description: "Developed a lead generation platform to identify business opportunities, analyze digital presence, and support outreach automation for local sales teams.",
     tech: ["React", "JavaScript", "API Integration", "Automation"],
